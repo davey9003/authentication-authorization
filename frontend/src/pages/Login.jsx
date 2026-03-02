@@ -67,7 +67,7 @@ const Login = () => {
           </button>
         </form>
         <div className="text-center mt-4">
-          <p>Don&apos;t have an account?</p>
+          <p>Don't have an account?</p>
           <Link to="/register" className="text-blue-500">
             Register here
           </Link>
